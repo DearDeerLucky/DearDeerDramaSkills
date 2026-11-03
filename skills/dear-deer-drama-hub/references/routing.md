@@ -4,6 +4,7 @@
 
 | 用户当前任务 | 入口 | 读取范围与执行边界 |
 |---|---|---|
+| 打开姿势参考库／查找动作姿态图 | dear-deer-drama-workbench | 读取 references/pose-reference.md；定位本机图库并核对磁盘和服务，打开或检索不触发生成、上传或发布 |
 | 从创意开始／继续剧本 | dear-deer-drama-workbench | 制作卡与当前节点；按需读取 N01／N02 |
 | /漫剧／参考 LibTV／导入五栏目剧本 | dear-deer-drama-hub → dear-deer-drama-workbench | 按当前阶段读取 [制作标准](../../dear-deer-drama-workbench/references/libtvStandards.md) 与 [提示词](../../dear-deer-drama-workbench/references/promptTemplates.md)，保留原稿和已选资产 |
 | Toonflow 画布 Agent／Codex CLI／MCP／H3 | dear-deer-drama-workbench＋实际 Toonflow 工具 | 读取 [桥接说明](../../dear-deer-drama-workbench/references/toonflowBridge.md) 及 H3 多图段，区分画布内 Agent 和外部 MCP，先查实时参考能力；技能读取、节点改写、真实生成与质量分别验收 |

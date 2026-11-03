@@ -32,6 +32,7 @@ description: "带新手在 Codex 制作短剧或漫剧，串联剧本、资产�
 N10 配音、音乐与音效从 N02／N07 接入 N11；N14 连续性、版本与返工覆盖各阶段；N15 专用 Skill 补全维护节点能力。花括号是可分别准备的资产环节，不要求启动子代理。
 
 - 执行某阶段，读 [references/stages.md](references/stages.md) 的对应段：输入、产出、通过标准与返工位置。
+- 打开或使用姿势参考库、动作／姿态图时，读 [references/pose-reference.md](references/pose-reference.md)；先查本机登记及素材可用性，再按需打开和选择，不自动生成或导入。
 - 创建卡片、分镜或进度记录，读 [references/cards.md](references/cards.md) 的对应模板，按实际项目裁剪。
 - 查找、绑定或补充专用 Skill，读 [references/skill-registry.md](references/skill-registry.md)。记录中“已发现”不等于已加载或已验证。
 - 编制、修改或审核视频提示词，读 [references/video-prompting.md](references/video-prompting.md)，用 [镜头提示词卡](assets/video-prompt-card.md) 保留导演稿、模型输入稿与实际执行证据。选择 MiniMax H3 时再读 [references/minimax-h3.md](references/minimax-h3.md)。

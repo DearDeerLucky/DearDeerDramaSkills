@@ -14,6 +14,7 @@ description: "漫剧总入口，用户称 /漫剧 时使用：管理 Dear Deer �
 先读 [references/catalog.json](references/catalog.json)，再按 [references/routing.md](references/routing.md) 找本次最直接的能力。用户指定某个 Skill 时优先使用它；已经知道要做什么时直接接入，不让用户先填管理问卷。
 
 - 故事、分集、任务卡、资产拆单、场景道具、分镜、资料网页和续做：`dear-deer-drama-workbench`。
+- 打开姿势参考库、动作／姿态参考图：交给 `dear-deer-drama-workbench` 的本地姿势参考模式；只打开或检索，不自动生成、上传或发布。
 - CG角色五方向、多轮面部与服装配件细化、转绘或精修：`dear-deer-cg-character-assets`。
 - LibTV 五栏目剧本、制作标准、锚点与分镜提示词：工作台的 `libtvStandards.md` 和 `promptTemplates.md`，按当前阶段读取。
 - MiniMovie／Toonflow 的画布 Agent、本机 Codex CLI、原生生图、MCP 读写及 H3 多参考原生音画：读取工作台的 [桥接说明](../dear-deer-drama-workbench/references/toonflowBridge.md)，先核对项目绑定和实时模型；H3 的参考数量与输入模式按当前目录判断，不能沿用旧“仅单首帧”说明。
