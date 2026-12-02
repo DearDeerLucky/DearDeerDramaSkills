@@ -67,6 +67,8 @@ MiniMovie 的项目绑定、具体节点与验证记录保存在创作目录或�
 
 ## 维护版本
 
+0.2.6 新增漫剧工作台手动更新入口（不定时更新），保留单 Skill 预检与备份。H3 提示词增加首帧状态预检、动作节拍、接镜锚定和远景可读性验收；单样实测不等于通用结论。
+
 0.2.5 更新 H3 多图参考交接：当前三个本地视频选项支持 1—9 张独立图片，首帧与角色／道具参考分别绑定；入口路由、角色资产交接与 [Toonflow 桥接](skills/dear-deer-drama-workbench/references/toonflowBridge.md) 统一要求先查实时模型。明确三图实跑与其余组合参数核验的范围，不以旧单首帧说明限制新能力，也不把多图输入等同于作品质量验收。
 
 0.2.4 合并 LibTV、Toonflow、整集和 CG 生产能力与五视角审稿、历史归档；接入[视频提示词方法](skills/dear-deer-drama-workbench/references/video-prompting.md)、[MiniMax H3 适配](skills/dear-deer-drama-workbench/references/minimax-h3.md)和[逐镜记录模板](skills/dear-deer-drama-workbench/assets/video-prompt-card.md)。图像校对、真实模型输入、当前提示词与既有输出分别留证；外部画布中断先恢复真实状态再继续。匿名提取记录见 [本轮经验与集成说明](extractions/2026-10-23-video-prompting-and-canvas-recovery.md)。

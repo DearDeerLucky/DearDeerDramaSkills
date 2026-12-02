@@ -7,6 +7,16 @@ description: "带新手在 Codex 制作短剧或漫剧，串联剧本、资产�
 
 把用户的创意或已有剧本推进到可观看的短剧／漫剧成片。以 Codex 为创作工作台，统筹剧本、人物、场景、器具、分镜、镜头、声音与后期；复用当前可用的专用 Skill。平台截图只作流程参考，不代表选定制作平台或允许操作其账户。
 
+## 手动更新本 Skill
+
+旧版没有此入口时，从 `$dear-deer-drama-hub` 的安装与维护入口或已核实的源仓库执行同一单 Skill 预检。不要只按标签的新旧判断，先核对目标提交。
+
+只在用户明确提出「检查更新」或「更新漫剧工作台 Skill」时进入本节；日常创作不联网检查，不装定时任务。
+
+1. 发布源固定为 [DearDeerDramaSkills](https://github.com/DearDeerLucky/DearDeerDramaSkills)，只比较 `skills/dear-deer-drama-workbench/`。使用明确指定或已验收的发布版本，记录标签及提交；没有已验收版本时，可以报告仓库差异，但不能把 main 的最新提交当作正式版自动安装。
+2. 在可信的本地仓库副本中查看改动，用现有 `scripts/skills.py` 执行 `validate` 和 `install --skill dear-deer-drama-workbench --dry-run`。Windows 使用可用的 Python 3（如 `py -3`），Mac 可用 `python3`；不要直接运行从未知网页复制的脚本。Dry-run 只给安装计划；若存在 `.dear-skill-origin.json`，用 `source_hashes` 分辨本机修改，再与发布源比较。没有来源记录则标为来源未明，不默认覆盖；确认未同步的内容已保留或并入目标版。
+3. 「检查更新」只报告，不写入。「更新」若已明确版本和可覆盖范围，则执行；否则只就实际冲突或版本请求决定。仅对选中的 Skill 运行 `install --skill dear-deer-drama-workbench --replace`，不用 `--all`。更新后回读目标文件与发布版，报告实际版本、备份位置和验证结果。现有安装器备份旧版但不自动回滚，若替换失败先验证备份再恢复。不开定时任务，不动其他 Skill、作品、模型、配置或运行中的工作流。
+
 ## 开始与续做
 
 1. 先读用户已提供的剧本、参考和当前工作台。区分已确认内容、候选和自己建议；保留原稿。
