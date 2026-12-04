@@ -67,6 +67,8 @@ MiniMovie 的项目绑定、具体节点与验证记录保存在创作目录或�
 
 ## 维护版本
 
+0.2.7 补充对白镜头的景别检查、手与道具的原速验收、角色原声跨插镜的剪辑示例。详见 [H3 三镜对白示例](skills/dear-deer-drama-workbench/references/h3-speaking-cutaway.md) 与[分镜交付规范](skills/dear-deer-drama-workbench/references/episodeDelivery.md)。
+
 0.2.6 新增漫剧工作台手动更新入口（不定时更新），保留单 Skill 预检与备份。H3 提示词增加首帧状态预检、动作节拍、接镜锚定和远景可读性验收；单样实测不等于通用结论。
 
 0.2.5 更新 H3 多图参考交接：当前三个本地视频选项支持 1—9 张独立图片，首帧与角色／道具参考分别绑定；入口路由、角色资产交接与 [Toonflow 桥接](skills/dear-deer-drama-workbench/references/toonflowBridge.md) 统一要求先查实时模型。明确三图实跑与其余组合参数核验的范围，不以旧单首帧说明限制新能力，也不把多图输入等同于作品质量验收。
